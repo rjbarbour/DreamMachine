@@ -1,8 +1,9 @@
 ---
+updated_date: '2026-12-30T20:41:19Z'
 id: decision-001
 title: Reference implementation for M1 is the 2008-modified spnet.m
 date: '2026-11-24T00:59:53Z'
-status: accepted, owner to confirm
+status: accepted
 ---
 ## Context
 

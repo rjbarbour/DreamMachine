@@ -14,7 +14,7 @@ A biomimetic SNN framework intended for computational neuroscience research, Heb
 > [docs/validation/spnet-statistics.md](docs/validation/spnet-statistics.md).
 > The older modules (`neurons`, `plasticity`, `network`) are a legacy prototype and
 > do not implement that model. Nothing for Aplysia exists yet. See
-> [docs/plan.md](docs/plan.md) for the milestones. Work is tracked in `backlog/`
+> the tracker for milestones and status: work is tracked in `backlog/`
 > ([Backlog.md](https://backlog.md), run `backlog board`).
 
 ## Relationship to WBE research programme

@@ -1,7 +1,11 @@
-# DreamMachine — Plan and Milestones
+# DreamMachine — Planning record of 2026-11-24
 
-**Revised:** 2026-11-24. Supersedes the four-phase roadmap of 2026-01-31.
-**Work tracking:** `backlog/` (Backlog.md). Run `backlog board` or `backlog task list --plain`.
+> **Historical record, not a live plan.** The Backlog.md tracker (`backlog/`) is the
+> sole authority for tasks, milestones, status and decisions. This file records the
+> audit and reasoning behind the plan as revised on 2026-11-24 and is being retired
+> (TASK-032). Strategic roadmap and literature synthesis belong to the
+> [WBE repository](https://github.com/rjbarbour/wbe). Do not update milestones here.
+
 **Sources:** every citation is a key in `references/manifest.jsonl`; prior-art notes are in `references/notes/`.
 
 ## 1. Why the plan changed
