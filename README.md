@@ -4,6 +4,10 @@
 
 A biomimetic SNN framework designed for computational neuroscience research, Hebbian learning experiments, and as groundwork for simulating biological neural circuits like *Aplysia californica*.
 
+## Relationship to WBE research programme
+
+DreamMachine is the **model and simulation implementation** workstream of the [WBE research project](https://github.com/rjbarbour/wbe). This repository owns spiking neural models, plasticity, simulation engines, virtual circuits, experiments, tests, performance optimisation and hardware acceleration. The WBE repository owns the research framework, strategic roadmap, literature synthesis, contribution leaderboard and coordination. Keep implementation artefacts here and cross-link results or research requirements rather than duplicating them.
+
 ## Features
 
 - **Izhikevich Neuron Model**: Efficient 2-variable model reproducing 20+ firing patterns
