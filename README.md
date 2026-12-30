@@ -17,6 +17,10 @@ A biomimetic SNN framework intended for computational neuroscience research, Heb
 > [docs/plan.md](docs/plan.md) for the milestones. Work is tracked in `backlog/`
 > ([Backlog.md](https://backlog.md), run `backlog board`).
 
+## Relationship to WBE research programme
+
+DreamMachine is the **model and simulation implementation** workstream of the [WBE research project](https://github.com/rjbarbour/wbe). This repository owns spiking neural models, plasticity, simulation engines, virtual circuits, experiments, tests, performance optimisation and hardware acceleration. The WBE repository owns the research framework, strategic roadmap, literature synthesis, contribution leaderboard and coordination. Keep implementation artefacts here and cross-link results or research requirements rather than duplicating them.
+
 ## Features
 
 - **`dreammachine.spnet`**: replication of `spnet.m` with per-synapse conduction delays, an inhibitory population, and STDP through a decaying weight derivative.
